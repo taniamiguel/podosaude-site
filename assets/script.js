@@ -8,13 +8,23 @@ if (!reduzido) {
   document.body.appendChild(s);
 }
 
-// Fotos do topo: alternam a cada 6 segundos
+// Fotos e vídeo do topo: cada foto fica 6 segundos e o vídeo toca até o fim
 const fotos = [...document.querySelectorAll('.foto')];
 const pontos = [...document.querySelectorAll('.ponto')];
 const painel = document.getElementById('fotos');
+const video = painel.querySelector('video');
 let atual = 0;
 let parado = reduzido;
 let sobre = false;
+let relogio;
+function agendar(ms) {
+  clearTimeout(relogio);
+  if (!parado) relogio = setTimeout(avancar, ms);
+}
+function avancar() {
+  if (sobre || document.hidden) return agendar(1000);
+  mostrar((atual + 1) % fotos.length);
+}
 function mostrar(n) {
   if (n === atual) return;
   fotos.forEach((f, i) => {
@@ -24,12 +34,23 @@ function mostrar(n) {
   });
   pontos.forEach((p, i) => i === n ? p.setAttribute('aria-current', 'true') : p.removeAttribute('aria-current'));
   atual = n;
+  if (fotos[n] === video) {
+    video.currentTime = 0;
+    agendar(30000); // reserva, caso o vídeo trave
+    video.play().catch(() => agendar(6000));
+  } else {
+    video.pause();
+    agendar(6000);
+  }
 }
-// Clicar em um ponto escolhe a foto e encerra a troca automática
-pontos.forEach((p, i) => p.addEventListener('click', () => { parado = true; mostrar(i); }));
+video.addEventListener('ended', () => { if (fotos[atual] === video && !parado) avancar(); });
+// Clicar em um ponto escolhe o item e encerra a troca automática
+pontos.forEach((p, i) => p.addEventListener('click', () => { parado = true; clearTimeout(relogio); mostrar(i); }));
 painel.addEventListener('mouseenter', () => { sobre = true; });
 painel.addEventListener('mouseleave', () => { sobre = false; });
-setInterval(() => { if (!parado && !sobre && !document.hidden) mostrar((atual + 1) % fotos.length); }, 6000);
+// O vídeo só começa a baixar depois que a página terminou de abrir
+addEventListener('load', () => { if (!navigator.connection?.saveData) video.preload = 'auto'; });
+agendar(6000);
 
 // Menu mobile
 const menu = document.getElementById('menu');

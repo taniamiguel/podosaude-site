@@ -1,363 +1,194 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Clínica PodoSaúde | Podologia em Cambé - PR</title>
-  <meta name="description" content="Clínica PodoSaúde em Cambé - PR. 10 anos de experiência em podologia: unha encravada e inflamadas, micose, calos e calosidades, órtese/fibra, pé diabético." />
-  <link rel="stylesheet" href="style.css" />
-  <link rel="icon" href="logo-podosaude.png" type="image/png" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clínica PodoSaúde | Podologia no centro de Cambé - PR</title>
+<meta name="description" content="Podologia em Cambé, Paraná. Unha encravada, micose, calosidades, órtese/fibra, corte e limpeza e pé diabético. Mais de 10 anos de atendimento. Rua Espanha, 639, Centro. (43) 99927-4561.">
+<meta name="theme-color" content="#00c8f4">
+<link rel="icon" href="assets/pe.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<script src="https://code.iconify.design/3/3.1.0/iconify.min.js" defer></script>
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MedicalBusiness","name":"Clínica PodoSaúde","description":"Clínica de podologia em Cambé, Paraná","telephone":"+55 43 99927-4561","openingHours":["Tu-Fr 08:00-18:00","Sa 08:00-12:00"],"address":{"@type":"PostalAddress","streetAddress":"Rua Espanha, 639","addressLocality":"Cambé","addressRegion":"PR","postalCode":"86181-050","addressCountry":"BR"}}
+</script>
 </head>
-<body>
+<body class="bg-white text-slate-900 min-h-screen w-full selection:bg-brand-100 selection:text-slate-900 relative overflow-x-hidden antialiased">
+<a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:z-[80] focus:top-3 focus:left-3 focus:bg-white focus:p-3">Pular para o conteúdo</a>
 
-  <!-- CABEÇALHO -->
-  <header class="topo">
-    <div class="container nav">
-      <img src="logo-podosaude.png" alt="Logo Clínica PodoSaúde" class="logo" />
+<!-- Fundo animado -->
+<div class="top-0 w-full -z-10 absolute blur-md h-[700px]" aria-hidden="true" style="mask-image:linear-gradient(to bottom,black 80%,transparent);-webkit-mask-image:linear-gradient(to bottom,black 80%,transparent)">
+  <div data-us-project="FixNvEwvWwbu3QX9qC3F" class="absolute w-full h-full left-0 top-0"></div>
+</div>
+<div class="fixed inset-0 z-0 pointer-events-none" aria-hidden="true">
+  <div class="absolute top-[-10%] right-[-10%] w-[600px] lg:w-[900px] h-[600px] lg:h-[900px] bg-brand-50 rounded-full blur-[80px] lg:blur-[120px] opacity-70"></div>
+  <div class="absolute bottom-[-10%] left-[-10%] w-[500px] lg:w-[700px] h-[500px] lg:h-[700px] bg-brand-50 rounded-full blur-[80px] lg:blur-[120px] opacity-70"></div>
+</div>
+<div class="fixed inset-0 z-0 pointer-events-none hidden lg:block h-screen" aria-hidden="true">
+  <div class="grid-line-v" style="left:6%"></div>
+  <div class="grid-line-v" style="left:28%"><div class="beam-v" style="animation:beam-v 6s infinite 1s"></div></div>
+  <div class="grid-line-v" style="left:62%"><div class="beam-v" style="animation:beam-v 7s infinite 3s"></div></div>
+  <div class="grid-line-v" style="left:94%"></div>
+  <div class="grid-line-h" style="top:35%"></div><div class="grid-line-h" style="top:75%"></div>
+</div>
 
-      <nav class="nav-links" id="menuNav">
-        <a href="#servicos">Serviços</a>
-        <a href="#sobre">Sobre</a>
-        <a href="#como-funciona">Como funciona</a>
-        <a href="#depoimentos">Depoimentos</a>
-        <a href="#localizacao">Localização</a>
-        <a href="#faq">Dúvidas</a>
-      </nav>
+<!-- Menu mobile -->
+<div id="menu" class="hidden-menu fixed inset-0 z-[60] bg-white/95 backdrop-blur-xl flex flex-col pt-28 px-8">
+  <button id="fechar" class="absolute top-5 right-4 p-2 text-slate-600" aria-label="Fechar menu"><span class="iconify w-7 h-7" data-icon="solar:close-circle-linear" aria-hidden="true"></span></button>
+  <nav class="flex flex-col gap-6 text-2xl font-medium tracking-tight" aria-label="Menu"><a href="#servicos" class="border-b border-slate-100 pb-4">Serviços</a><a href="#sinais" class="border-b border-slate-100 pb-4">Quando procurar</a><a href="#depoimentos" class="border-b border-slate-100 pb-4">Depoimentos</a><a href="#local" class="border-b border-slate-100 pb-4">Localização</a><a href="#duvidas" class="border-b border-slate-100 pb-4">Dúvidas</a></nav>
+  <a href="https://wa.me/5543999274561?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Cl%C3%ADnica%20PodoSa%C3%BAde." target="_blank" rel="noopener" class="mt-auto mb-12 flex items-center justify-center gap-2 font-semibold bg-brand-400 text-slate-900 py-4 rounded"><span class="iconify w-5 h-5" data-icon="ri:whatsapp-line" aria-hidden="true"></span>Agendar consulta</a>
+</div>
 
-      <div class="nav-acoes">
-        <a class="botao pequeno" href="https://wa.me/c/5543999274561" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
-        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+<!-- Navbar -->
+<header class="z-50 w-full h-[80px] lg:h-[100px] flex items-center justify-between px-6 lg:px-[6%] border-b border-slate-100 bg-white/80 backdrop-blur-md sticky top-0">
+  <a href="#topo" class="flex items-center gap-2" aria-label="Clínica PodoSaúde, início"><svg viewBox="88 34 132 156" class="h-11 lg:h-14 w-auto text-brand-400" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M208.9 95.4L208.4 95.7L205.6 98.4L200.9 102.5L197.5 105.0L185.3 112.7L178.3 116.5L171.9 120.3L167.3 123.4L164.1 126.3L162.2 129.1L160.6 132.4L156.0 150.1L154.6 154.5L153.1 158.1L151.6 160.8L148.8 164.7L146.6 167.1L143.6 169.8L137.6 173.7L135.1 175.0L129.5 177.3L123.0 179.3L118.2 180.3L112.8 180.9L106.2 180.5L100.6 179.5L99.9 179.6L100.0 180.0L101.2 180.9L104.0 182.0L108.9 183.2L114.5 183.6L117.9 183.2L124.6 181.7L132.2 178.6L139.0 175.1L145.4 171.1L150.5 166.4L153.1 163.0L154.9 160.3L158.6 153.0L165.9 135.8L168.9 130.6L172.3 125.9L175.0 123.0L180.6 118.3L183.9 116.2L187.6 113.5L197.3 107.5L199.7 105.7L206.2 99.7L208.1 97.2ZM128.4 81.4L127.4 86.3L127.0 91.2L124.3 111.5L123.9 121.4L124.1 126.3L123.7 137.2L123.0 146.7L122.2 152.3L121.7 154.4L120.6 157.0L119.3 159.3L116.9 162.6L115.0 164.4L111.7 166.6L108.7 168.3L104.5 169.9L99.9 171.1L99.5 171.4L99.8 171.6L103.8 171.8L107.3 171.3L110.7 170.2L114.7 168.2L118.0 165.7L120.5 163.1L122.6 159.7L123.9 156.6L124.6 153.8L125.4 147.5L126.7 128.1L126.8 122.3L127.5 115.1L127.7 106.8L128.5 95.1L128.4 88.1L128.6 83.3ZM177.6 51.9L177.5 52.5L177.9 53.5L180.0 57.3L182.2 60.1L184.8 62.7L186.4 64.0L188.4 65.2L195.5 68.6L197.8 69.9L202.5 73.4L206.0 76.8L208.1 79.9L209.5 83.0L210.4 87.4L210.6 90.9L211.3 86.5L211.2 83.5L210.2 79.7L209.5 78.3L208.5 77.0L206.8 75.3L201.4 70.7L196.3 67.1L187.9 62.0L183.6 59.0L181.6 57.1L178.3 52.4L177.9 51.9ZM175.3 45.2L175.2 46.0L175.4 46.5L175.9 46.9L175.8 45.7L175.6 45.2Z"/></svg><img src="assets/nome.png" alt="" width="280" height="88" class="h-9 lg:h-11 w-auto"></a>
+  <nav class="hidden lg:flex text-sm font-medium text-slate-600 gap-x-6 xl:gap-x-8 items-center" aria-label="Principal"><a href="#servicos" class="hover:text-slate-900 hover:underline decoration-brand-400 decoration-2 underline-offset-4">Serviços</a><a href="#sinais" class="hover:text-slate-900 hover:underline decoration-brand-400 decoration-2 underline-offset-4">Quando procurar</a><a href="#depoimentos" class="hover:text-slate-900 hover:underline decoration-brand-400 decoration-2 underline-offset-4">Depoimentos</a><a href="#local" class="hover:text-slate-900 hover:underline decoration-brand-400 decoration-2 underline-offset-4">Localização</a><a href="#duvidas" class="hover:text-slate-900 hover:underline decoration-brand-400 decoration-2 underline-offset-4">Dúvidas</a></nav>
+  <div class="flex items-center">
+    <a href="https://wa.me/5543999274561?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Cl%C3%ADnica%20PodoSa%C3%BAde." target="_blank" rel="noopener" class="hidden lg:flex items-center gap-2 text-sm font-semibold bg-brand-400 text-slate-900 py-2.5 px-5 rounded hover:bg-brand-300 transition-all shadow-md shadow-brand-100"><span class="iconify w-4 h-4" data-icon="ri:whatsapp-line" aria-hidden="true"></span>Agendar</a>
+    <button id="abrir" class="lg:hidden p-2 -mr-2 text-slate-700" aria-label="Abrir menu"><span class="iconify w-7 h-7" data-icon="solar:hamburger-menu-linear" aria-hidden="true"></span></button>
+  </div>
+</header>
+
+<main id="conteudo">
+<!-- Hero -->
+<section id="topo" class="flex flex-col lg:block lg:h-[calc(100vh-100px)] lg:min-h-[740px] z-10 w-full relative">
+  <div class="flex flex-col justify-center px-6 pt-16 pb-12 lg:py-0 lg:px-10 xl:px-12 lg:absolute lg:top-0 lg:right-[38%] lg:bottom-[6%] lg:left-[28%] z-20 relative">
+    <h1 class="text-6xl md:text-7xl lg:text-[3.75rem] xl:text-[4.75rem] leading-none font-semibold tracking-tight text-center lg:text-left">
+      <span class="hl animate-reveal delay-100">Seus pés</span>
+      <span class="hl text-slate-400 lg:ml-[.1em] xl:ml-[.5em] whitespace-nowrap animate-reveal delay-200">em boas</span>
+      <span class="hl text-brand-400 animate-reveal delay-300">mãos.</span>
+    </h1>
+    <div class="flex flex-col sm:flex-row lg:flex-col xl:flex-row animate-reveal delay-500 justify-center lg:justify-start mt-10 gap-6 items-center lg:items-start xl:items-center">
+      <a href="https://wa.me/5543999274561?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Cl%C3%ADnica%20PodoSa%C3%BAde." target="_blank" rel="noopener" class="group flex items-center gap-3 pl-6 pr-2 py-2 bg-white hover:bg-brand-50 border border-slate-200 hover:border-brand-200 rounded-full transition-all shadow-sm whitespace-nowrap">
+        <span class="text-sm font-medium text-slate-800">Agendar consulta</span>
+        <span class="w-10 h-10 bg-brand-400 rounded-full flex items-center justify-center text-slate-900 group-hover:translate-x-0.5 transition-transform"><span class="iconify w-4 h-4" data-icon="solar:arrow-right-linear" aria-hidden="true"></span></span>
+      </a>
+      <a href="tel:+5543999274561" class="group text-center lg:text-left whitespace-nowrap"><span class="block text-xs text-slate-600">Ligue para a clínica</span><span class="block text-sm font-semibold text-slate-900 group-hover:underline decoration-brand-400 decoration-2 underline-offset-4">(43) 99927-4561</span></a>
+    </div>
+  </div>
+
+  <div class="relative order-3 lg:order-none w-full px-6 py-12 border-y border-slate-100 lg:border-y-0 lg:border-r lg:absolute lg:left-[6%] lg:top-0 lg:bottom-[6%] lg:w-[22%] lg:p-0 flex flex-col">
+    <p class="animate-reveal delay-200 lg:pt-12 lg:pr-8 leading-relaxed text-base text-slate-600 text-center lg:text-left max-w-md mx-auto lg:mx-0">Podologia no centro de Cambé. Há mais de 10 anos cuidando de unhas, calos e da saúde dos pés.</p>
+    <div class="mt-10 lg:mt-0 lg:absolute lg:top-[62%] lg:bottom-0 lg:inset-x-0 lg:border-t border-slate-100 lg:pt-6 flex flex-col justify-between gap-8">
+      <div class="hidden lg:block marker -top-[2.5px] -left-[2.5px]"></div><div class="hidden lg:block marker -top-[2.5px] -right-[2.5px]"></div>
+      <div class="absolute top-[-1px] inset-x-0 h-[1px] overflow-hidden hidden lg:block"><div class="beam-h" style="animation:beam-h 5s infinite"></div></div>
+      <div class="overflow-hidden lg:pr-4"><p class="text-sm text-slate-600 mb-4 text-center lg:text-left">Atendemos</p>
+        <div class="mask-linear-fade overflow-hidden"><div class="flex w-max animate-marquee"><div class="flex gap-10 pr-10 items-center" ><span class="text-slate-500 font-semibold text-base whitespace-nowrap">Unha encravada</span><span class="text-slate-500 font-semibold text-base whitespace-nowrap">Micose de unha</span><span class="text-slate-500 font-semibold text-base whitespace-nowrap">Calosidades</span><span class="text-slate-500 font-semibold text-base whitespace-nowrap">Órtese / Fibra</span><span class="text-slate-500 font-semibold text-base whitespace-nowrap">Corte e limpeza</span><span class="text-slate-500 font-semibold text-base whitespace-nowrap">Pé diabético</span></div><div class="flex gap-10 pr-10 items-center" aria-hidden=true><span class="text-slate-500 font-semibold text-base whitespace-nowrap">Unha encravada</span><span class="text-slate-500 font-semibold text-base whitespace-nowrap">Micose de unha</span><span class="text-slate-500 font-semibold text-base whitespace-nowrap">Calosidades</span><span class="text-slate-500 font-semibold text-base whitespace-nowrap">Órtese / Fibra</span><span class="text-slate-500 font-semibold text-base whitespace-nowrap">Corte e limpeza</span><span class="text-slate-500 font-semibold text-base whitespace-nowrap">Pé diabético</span></div></div></div></div>
+      <p class="flex items-center justify-center lg:justify-start gap-2 text-sm text-slate-600"><span class="iconify w-4 h-4 text-brand-400" data-icon="solar:map-point-linear" aria-hidden="true"></span>Rua Espanha, 639, Centro</p>
+    </div>
+  </div>
+
+  <div class="relative order-2 lg:order-none w-full h-[360px] lg:absolute lg:left-[62%] lg:right-[6%] lg:top-0 lg:h-[62%] lg:w-auto overflow-hidden group animate-reveal delay-200 foot-panel" id="fotos">
+    <img src="assets/consultorio.webp" alt="Consultório da Clínica PodoSaúde, com cadeira de atendimento e luminária" width="1300" height="1733" fetchpriority="high" class="foto ativa primeira absolute inset-0 w-full h-full object-cover object-[50%_28%]">
+    <img src="assets/fachada.webp" alt="Fachada da Clínica PodoSaúde, na Rua Espanha, em Cambé" width="1300" height="1733" class="foto absolute inset-0 w-full h-full object-cover object-[50%_35%]">
+    <div id="pontos" class="absolute top-4 right-4 z-10 flex rounded-full bg-white/90 px-1.5"><button class="ponto" aria-label="Ver foto do consultório" aria-current="true"></button><button class="ponto" aria-label="Ver foto da fachada"></button></div>
+    <div class="absolute bottom-6 left-6 lg:left-auto lg:right-6 z-10 bg-white px-4 py-3 rounded shadow-sm"><span class="block font-display text-2xl leading-none font-semibold text-slate-900">+10 anos</span><span class="block text-xs text-slate-600 mt-1">de atendimento</span></div>
+  </div>
+
+  <div class="relative order-4 lg:order-none p-6 lg:p-0 lg:absolute lg:right-[6%] lg:left-[62%] lg:top-[62%] lg:bottom-[6%] animate-reveal delay-300">
+    <div class="flex flex-col bg-white w-full h-full rounded-sm lg:rounded-none p-7 lg:p-5 relative shadow-lg shadow-slate-200/50 justify-between gap-4 border border-slate-100 lg:border-0 lg:border-l">
+      <div class="flex items-start justify-between"><div><h2 class="text-xl font-semibold tracking-tight">Venha nos visitar</h2><p class="text-sm text-slate-600 leading-relaxed mt-2">Rua Espanha, 639<br>Centro, Cambé - PR</p><p class="flex items-start gap-2 text-sm text-slate-600 mt-2 [&>svg]:mt-0.5"><span class="iconify w-4 h-4 text-brand-400" data-icon="solar:clock-circle-linear" aria-hidden="true"></span><span>Terça a sexta, 8h às 18h<br>Sábado, 8h às 12h</span></p></div>
+        <div class="w-12 h-12 bg-brand-50 rounded-full flex items-center justify-center text-brand-400 shrink-0"><span class="iconify w-6 h-6" data-icon="solar:map-point-linear" aria-hidden="true"></span></div></div>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Espanha,+639,+Centro,+Camb%C3%A9+-+PR" target="_blank" rel="noopener" class="group border-t border-slate-100 pt-4 text-sm font-semibold text-slate-900 hover:text-slate-900 hover:underline decoration-brand-400 decoration-2 underline-offset-4 flex items-center justify-between">Como chegar<span class="group-hover:translate-x-1 transition-transform"><span class="iconify w-4 h-4" data-icon="solar:arrow-right-linear" aria-hidden="true"></span></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- Quando procurar -->
+<section id="sinais" class="w-full relative z-10 bg-white border-b border-slate-100 overflow-hidden">
+  <div class="px-6 lg:px-[6%] py-24 lg:py-32 max-w-[1600px] mx-auto grid lg:grid-cols-2 gap-12 lg:gap-24 items-center">
+    <div class="scroll-reveal">
+      <h2 class="text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight leading-[1.08] mb-6">Pé que dói não é <span class="text-brand-400">coisa normal.</span></h2>
+      <p class="text-lg text-slate-600 leading-relaxed mb-10 max-w-lg">Dor, pele grossa ou uma unha que mudou de cor merecem atenção. Quanto antes você cuida, mais simples costuma ser o tratamento.</p>
+      <div class="group inline-block"><div class="font-display text-4xl font-semibold tracking-tight mb-2 group-hover:underline decoration-brand-400 decoration-2 underline-offset-4">+10 anos</div><div class="h-0.5 w-12 bg-brand-400 mb-3 group-hover:w-full transition-all duration-700"></div><p class="text-sm text-slate-600">cuidando dos pés de quem vive em Cambé</p></div>
+    </div>
+    <div class="relative group scroll-reveal delay-200">
+      <div class="absolute -inset-4 bg-gradient-to-r from-brand-100 to-brand-50 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-2xl"></div>
+      <form id="sintomas" class="relative bg-white border border-slate-200 rounded-sm p-6 lg:p-8 shadow-sm">
+        <h3 class="text-xl font-semibold tracking-tight">O que você está sentindo?</h3>
+        <p class="text-sm text-slate-600 mt-2 mb-6">Marque as opções e envie para a clínica pelo WhatsApp.</p>
+        <div class="grid sm:grid-cols-2 gap-3"><label class="flex items-center gap-3 p-3.5 border border-slate-200 rounded-sm cursor-pointer text-sm text-slate-700 hover:border-brand-300 transition-colors has-[:checked]:border-brand-400 has-[:checked]:bg-brand-50 has-[:checked]:text-slate-900"><input type="checkbox" name="s" value="Unha encravada ou dolorida" class="w-4 h-4 accent-[#00c8f4]">Unha encravada ou dolorida</label><label class="flex items-center gap-3 p-3.5 border border-slate-200 rounded-sm cursor-pointer text-sm text-slate-700 hover:border-brand-300 transition-colors has-[:checked]:border-brand-400 has-[:checked]:bg-brand-50 has-[:checked]:text-slate-900"><input type="checkbox" name="s" value="Calo ou pele grossa" class="w-4 h-4 accent-[#00c8f4]">Calo ou pele grossa</label><label class="flex items-center gap-3 p-3.5 border border-slate-200 rounded-sm cursor-pointer text-sm text-slate-700 hover:border-brand-300 transition-colors has-[:checked]:border-brand-400 has-[:checked]:bg-brand-50 has-[:checked]:text-slate-900"><input type="checkbox" name="s" value="Unha amarelada ou grossa" class="w-4 h-4 accent-[#00c8f4]">Unha amarelada ou grossa</label><label class="flex items-center gap-3 p-3.5 border border-slate-200 rounded-sm cursor-pointer text-sm text-slate-700 hover:border-brand-300 transition-colors has-[:checked]:border-brand-400 has-[:checked]:bg-brand-50 has-[:checked]:text-slate-900"><input type="checkbox" name="s" value="Calcanhar rachado" class="w-4 h-4 accent-[#00c8f4]">Calcanhar rachado</label><label class="flex items-center gap-3 p-3.5 border border-slate-200 rounded-sm cursor-pointer text-sm text-slate-700 hover:border-brand-300 transition-colors has-[:checked]:border-brand-400 has-[:checked]:bg-brand-50 has-[:checked]:text-slate-900"><input type="checkbox" name="s" value="Tenho diabetes" class="w-4 h-4 accent-[#00c8f4]">Tenho diabetes</label><label class="flex items-center gap-3 p-3.5 border border-slate-200 rounded-sm cursor-pointer text-sm text-slate-700 hover:border-brand-300 transition-colors has-[:checked]:border-brand-400 has-[:checked]:bg-brand-50 has-[:checked]:text-slate-900"><input type="checkbox" name="s" value="Quero fazer manutenção" class="w-4 h-4 accent-[#00c8f4]">Quero fazer manutenção</label></div>
+        <button class="mt-6 w-full flex items-center justify-center gap-2 bg-brand-400 hover:bg-brand-300 text-slate-900 font-semibold text-sm py-4 rounded transition-colors"><span class="iconify w-5 h-5" data-icon="ri:whatsapp-line" aria-hidden="true"></span>Enviar e agendar</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Serviços -->
+<section id="servicos" class="py-24 lg:py-32 bg-[#f6fbfe] w-full z-10 relative">
+  <div class="absolute inset-0 pointer-events-none hidden lg:block" aria-hidden="true"><div class="grid-line-v" style="left:6%"></div><div class="grid-line-v" style="left:28%"></div><div class="grid-line-v" style="left:62%"></div><div class="grid-line-v" style="right:6%"></div></div>
+  <div class="relative px-6 lg:px-[6%] max-w-[1600px] mx-auto">
+    <h2 class="text-4xl lg:text-7xl font-medium tracking-tight mb-16 max-w-4xl scroll-reveal">Cuidado completo <span class="text-brand-400">para seus pés.</span></h2>
+    <div id="bento" class="grid md:grid-cols-2 lg:grid-cols-6 gap-6">
+      <div class="scroll-reveal  lg:col-span-2"><div class="group hover:bg-white transition-all duration-300 flex flex-col hover:border-brand-200 border-slate-200 border rounded-sm p-8 relative bg-white/40 backdrop-blur-sm justify-start overflow-hidden shadow-sm hover:shadow-md h-full"><div class="pointer-events-none absolute -inset-px opacity-0 transition-opacity duration-300 group-hover:opacity-100" style="background: radial-gradient(400px circle at var(--mouse-x) var(--mouse-y), rgba(0,200,244,.14), transparent 40%)"></div><div class="h-12 w-12 bg-brand-50 rounded-lg flex items-center justify-center text-brand-400 mb-8 relative"><span class="iconify w-6 h-6" data-icon="solar:health-linear" aria-hidden="true"></span></div><div class="relative"><h3 class="text-lg font-semibold text-slate-900 mb-2 tracking-tight">Unha encravada</h3><p class="text-sm text-slate-600 leading-relaxed">Avaliação e cuidado técnico para reduzir desconforto e orientar a prevenção de novas crises.</p></div></div></div>
+      <div class="scroll-reveal delay-100 lg:col-span-2"><div class="group hover:bg-white transition-all duration-300 flex flex-col hover:border-brand-200 border-slate-200 border rounded-sm p-8 relative bg-white/40 backdrop-blur-sm justify-start overflow-hidden shadow-sm hover:shadow-md h-full"><div class="pointer-events-none absolute -inset-px opacity-0 transition-opacity duration-300 group-hover:opacity-100" style="background: radial-gradient(400px circle at var(--mouse-x) var(--mouse-y), rgba(0,200,244,.14), transparent 40%)"></div><div class="h-12 w-12 bg-brand-50 rounded-lg flex items-center justify-center text-brand-400 mb-8 relative"><span class="iconify w-6 h-6" data-icon="solar:shield-check-linear" aria-hidden="true"></span></div><div class="relative"><h3 class="text-lg font-semibold text-slate-900 mb-2 tracking-tight">Micose de unha</h3><p class="text-sm text-slate-600 leading-relaxed">Acompanhamento podológico e orientação para cuidados durante todo o tratamento.</p></div></div></div>
+      <div class="scroll-reveal delay-200 lg:col-span-2"><div class="group hover:bg-white transition-all duration-300 flex flex-col hover:border-brand-200 border-slate-200 border rounded-sm p-8 relative bg-white/40 backdrop-blur-sm justify-start overflow-hidden shadow-sm hover:shadow-md h-full"><div class="pointer-events-none absolute -inset-px opacity-0 transition-opacity duration-300 group-hover:opacity-100" style="background: radial-gradient(400px circle at var(--mouse-x) var(--mouse-y), rgba(0,200,244,.14), transparent 40%)"></div><div class="h-12 w-12 bg-brand-50 rounded-lg flex items-center justify-center text-brand-400 mb-8 relative"><span class="iconify w-6 h-6" data-icon="solar:layers-minimalistic-linear" aria-hidden="true"></span></div><div class="relative"><h3 class="text-lg font-semibold text-slate-900 mb-2 tracking-tight">Calosidades</h3><p class="text-sm text-slate-600 leading-relaxed">Cuidados para aliviar incômodos causados por calos, rachaduras e ressecamento.</p></div></div></div>
+      <div class="scroll-reveal  lg:col-span-2"><div class="group hover:bg-white transition-all duration-300 flex flex-col hover:border-brand-200 border-slate-200 border rounded-sm p-8 relative bg-white/40 backdrop-blur-sm justify-start overflow-hidden shadow-sm hover:shadow-md h-full"><div class="pointer-events-none absolute -inset-px opacity-0 transition-opacity duration-300 group-hover:opacity-100" style="background: radial-gradient(400px circle at var(--mouse-x) var(--mouse-y), rgba(0,200,244,.14), transparent 40%)"></div><div class="h-12 w-12 bg-brand-50 rounded-lg flex items-center justify-center text-brand-400 mb-8 relative"><span class="iconify w-6 h-6" data-icon="solar:ruler-angular-linear" aria-hidden="true"></span></div><div class="relative"><h3 class="text-lg font-semibold text-slate-900 mb-2 tracking-tight">Órtese / Fibra</h3><p class="text-sm text-slate-600 leading-relaxed">Auxílio na correção do crescimento da unha com acompanhamento periódico e personalizado.</p></div></div></div>
+      <div class="scroll-reveal delay-100 lg:col-span-2"><div class="group hover:bg-white transition-all duration-300 flex flex-col hover:border-brand-200 border-slate-200 border rounded-sm p-8 relative bg-white/40 backdrop-blur-sm justify-start overflow-hidden shadow-sm hover:shadow-md h-full"><div class="pointer-events-none absolute -inset-px opacity-0 transition-opacity duration-300 group-hover:opacity-100" style="background: radial-gradient(400px circle at var(--mouse-x) var(--mouse-y), rgba(0,200,244,.14), transparent 40%)"></div><div class="h-12 w-12 bg-brand-50 rounded-lg flex items-center justify-center text-brand-400 mb-8 relative"><span class="iconify w-6 h-6" data-icon="solar:scissors-linear" aria-hidden="true"></span></div><div class="relative"><h3 class="text-lg font-semibold text-slate-900 mb-2 tracking-tight">Corte e limpeza</h3><p class="text-sm text-slate-600 leading-relaxed">Atendimento preventivo para manter os pés saudáveis, confortáveis e bem cuidados.</p></div></div></div>
+      <div class="scroll-reveal delay-200 lg:col-span-2"><div class="group hover:bg-white transition-all duration-300 flex flex-col hover:border-brand-200 border-slate-200 border rounded-sm p-8 relative bg-white/40 backdrop-blur-sm justify-start overflow-hidden shadow-sm hover:shadow-md h-full"><div class="pointer-events-none absolute -inset-px opacity-0 transition-opacity duration-300 group-hover:opacity-100" style="background: radial-gradient(400px circle at var(--mouse-x) var(--mouse-y), rgba(0,200,244,.14), transparent 40%)"></div><div class="h-12 w-12 bg-brand-50 rounded-lg flex items-center justify-center text-brand-400 mb-8 relative"><span class="iconify w-6 h-6" data-icon="solar:heart-pulse-linear" aria-hidden="true"></span></div><div class="relative"><h3 class="text-lg font-semibold text-slate-900 mb-2 tracking-tight">Pé diabético</h3><p class="text-sm text-slate-600 leading-relaxed">Atenção especial, prevenção de lesões e orientação contínua para pacientes que exigem mais cuidado.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Depoimentos -->
+<section id="depoimentos" class="pt-24 lg:pt-32 w-full z-10 relative bg-white">
+  <div class="px-6 lg:px-[6%] max-w-[1600px] mx-auto">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 scroll-reveal">
+      <h2 class="text-4xl lg:text-5xl font-semibold tracking-tight">Quem já cuidou dos pés <span class="text-brand-400">com a gente.</span></h2>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Podosa%C3%BAde+Podologia+Camb%C3%A9+PR" target="_blank" rel="noopener" class="flex items-center gap-3 text-sm text-slate-600 hover:text-slate-900 transition-colors shrink-0"><span class="font-display text-3xl font-semibold text-slate-900">5,0</span><span><span class="flex gap-0.5 text-yellow-400"><span class="iconify w-4 h-4" data-icon="solar:star-bold" aria-hidden="true"></span><span class="iconify w-4 h-4" data-icon="solar:star-bold" aria-hidden="true"></span><span class="iconify w-4 h-4" data-icon="solar:star-bold" aria-hidden="true"></span><span class="iconify w-4 h-4" data-icon="solar:star-bold" aria-hidden="true"></span><span class="iconify w-4 h-4" data-icon="solar:star-bold" aria-hidden="true"></span></span>Nota no Google</span></a>
+    </div>
+    <div class="grid lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-7 flex scroll-reveal"><figure class="bg-white p-8 lg:p-10 rounded-sm border border-slate-200 hover:border-brand-200 hover:shadow-md transition-all duration-300 flex-1 flex flex-col justify-between"><div><blockquote class="text-2xl lg:text-3xl font-light tracking-tight leading-relaxed mb-8 text-slate-700">“Atendimento perfeito! A única até hoje de Cambé e região que conseguiu resolver todos os meus problemas de unha encravada! Regiane parabéns pelo o trabalho impecável indicado de olhos fechados!”</blockquote></div><figcaption class="flex items-center gap-4 border-t border-slate-100 pt-6"><span class="w-10 h-10 rounded-full bg-brand-400 text-slate-900 font-semibold flex items-center justify-center" aria-hidden="true">V</span><span><span class="block font-medium text-slate-900 text-sm">Victor D.</span><span class="text-xs text-slate-600">Paciente</span></span></figcaption></figure></div>
+      <div class="lg:col-span-5 flex flex-col gap-6 scroll-reveal delay-100"><figure class="bg-white p-8 lg:p-10 rounded-sm border border-slate-200 hover:border-brand-200 hover:shadow-md transition-all duration-300 flex-1 flex flex-col justify-between"><div><blockquote class="text-base leading-relaxed mb-8 text-slate-700">“A equipe da PodoSaúde prima pela excelência do atendimento! Sempre sou muito acolhida, com ótimos resultados no tratamento.”</blockquote></div><figcaption class="flex items-center gap-4 border-t border-slate-100 pt-6"><span class="w-10 h-10 rounded-full bg-brand-400 text-slate-900 font-semibold flex items-center justify-center" aria-hidden="true">M</span><span><span class="block font-medium text-slate-900 text-sm">Maria L.</span><span class="text-xs text-slate-600">Paciente</span></span></figcaption></figure><figure class="bg-white p-8 lg:p-10 rounded-sm border border-slate-200 hover:border-brand-200 hover:shadow-md transition-all duration-300 flex-1 flex flex-col justify-between"><div><blockquote class="text-base leading-relaxed mb-8 text-slate-700">“Muito bom o atendimento, atende sempre na hora marcada, sou cliente há 5 anos. Super recomendo!”</blockquote></div><figcaption class="flex items-center gap-4 border-t border-slate-100 pt-6"><span class="w-10 h-10 rounded-full bg-brand-400 text-slate-900 font-semibold flex items-center justify-center" aria-hidden="true">C</span><span><span class="block font-medium text-slate-900 text-sm">Christiane B.</span><span class="text-xs text-slate-600">Paciente</span></span></figcaption></figure></div>
+    </div>
+    <div class="grid lg:grid-cols-3 gap-6 mt-6 scroll-reveal"><figure class="bg-white p-8 lg:p-10 rounded-sm border border-slate-200 hover:border-brand-200 hover:shadow-md transition-all duration-300 flex-1 flex flex-col justify-between"><div><blockquote class="text-base leading-relaxed mb-8 text-slate-700">“A Erica é sempre muito atenciosa e cuidou do meu pé com dedicação, tanto que nem senti dor para desencravar minha unha. Nota 10 super recomendo.”</blockquote></div><figcaption class="flex items-center gap-4 border-t border-slate-100 pt-6"><span class="w-10 h-10 rounded-full bg-brand-400 text-slate-900 font-semibold flex items-center justify-center" aria-hidden="true">M</span><span><span class="block font-medium text-slate-900 text-sm">Marizete D.</span><span class="text-xs text-slate-600">Paciente</span></span></figcaption></figure><figure class="bg-white p-8 lg:p-10 rounded-sm border border-slate-200 hover:border-brand-200 hover:shadow-md transition-all duration-300 flex-1 flex flex-col justify-between"><div><blockquote class="text-base leading-relaxed mb-8 text-slate-700">“Foi a primeira vez que procurei o serviços da clínica, amei!! São muito atenciosos, pacientes com o atendimento às crianças. Super indico”</blockquote></div><figcaption class="flex items-center gap-4 border-t border-slate-100 pt-6"><span class="w-10 h-10 rounded-full bg-brand-400 text-slate-900 font-semibold flex items-center justify-center" aria-hidden="true">J</span><span><span class="block font-medium text-slate-900 text-sm">Juliana C.</span><span class="text-xs text-slate-600">Paciente</span></span></figcaption></figure><figure class="bg-white p-8 lg:p-10 rounded-sm border border-slate-200 hover:border-brand-200 hover:shadow-md transition-all duration-300 flex-1 flex flex-col justify-between"><div><blockquote class="text-base leading-relaxed mb-8 text-slate-700">“Atendimento excelente desde a recepção. Podologa Erica super atenciosa e pontual. Atende minhas necessidades e da sugestões úteis no cuidado dos meus pés. Super recomendo!!”</blockquote></div><figcaption class="flex items-center gap-4 border-t border-slate-100 pt-6"><span class="w-10 h-10 rounded-full bg-brand-400 text-slate-900 font-semibold flex items-center justify-center" aria-hidden="true">J</span><span><span class="block font-medium text-slate-900 text-sm">Juliana R.</span><span class="text-xs text-slate-600">Paciente</span></span></figcaption></figure></div>
+  </div>
+</section>
+
+<!-- Localização -->
+<section id="local" class="py-24 lg:py-32 w-full z-10 relative bg-white">
+  <div class="px-6 lg:px-[6%] max-w-[1600px] mx-auto relative">
+    <div class="grid lg:grid-cols-12 gap-8 mb-8">
+      <div class="lg:col-span-7 flex flex-col gap-6">
+        <div class="border border-slate-100 bg-[#f6fbfe] rounded-sm p-8 lg:p-12 flex items-center min-h-[200px]"><h2 class="leading-[1.05] text-4xl lg:text-5xl font-semibold tracking-tight">No centro de Cambé, <span class="text-brand-400">perto de você.</span></h2></div>
+        <div class="h-[400px] lg:h-auto lg:min-h-[460px] lg:flex-1 overflow-hidden border-slate-200 border rounded-sm relative shadow-sm bg-brand-50"><iframe title="Mapa: Rua Espanha, 639, Centro, Cambé" src="https://www.google.com/maps?q=Rua+Espanha,+639,+Centro,+Camb%C3%A9+-+PR&amp;hl=pt-BR&amp;z=16&amp;output=embed" class="absolute inset-0 w-full h-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      </div>
+      <div class="lg:col-span-5 flex flex-col gap-6">
+        <div class="bg-white p-8 lg:p-10 rounded-sm border border-slate-200 hover:border-brand-200 hover:shadow-md transition-all duration-300 flex-1"><h3 class="text-xl font-semibold tracking-tight mb-8">Como é o atendimento</h3><ol class="space-y-8"><li class="flex gap-5"><span class="font-display text-2xl font-semibold text-brand-400 w-6 shrink-0">1</span><div><h4 class="font-medium text-slate-900">Agende pelo WhatsApp</h4><p class="text-slate-600 text-sm leading-relaxed mt-1">Escolha o melhor dia e horário para sua avaliação na clínica.</p></div></li><li class="flex gap-5"><span class="font-display text-2xl font-semibold text-brand-400 w-6 shrink-0">2</span><div><h4 class="font-medium text-slate-900">Avaliação completa</h4><p class="text-slate-600 text-sm leading-relaxed mt-1">Avaliamos o seu caso com calma e explicamos o que será feito em cada etapa.</p></div></li><li class="flex gap-5"><span class="font-display text-2xl font-semibold text-brand-400 w-6 shrink-0">3</span><div><h4 class="font-medium text-slate-900">Cuidado e orientação</h4><p class="text-slate-600 text-sm leading-relaxed mt-1">Você recebe o tratamento e orientações práticas para manter os resultados em casa.</p></div></li></ol></div>
+        <div class="bg-white p-8 rounded-sm border border-slate-200 hover:border-brand-200 hover:shadow-md transition-all duration-300"><h3 class="text-xl font-semibold tracking-tight mb-5">Fale com a clínica</h3>
+          <a href="tel:+5543999274561" class="block font-display text-3xl font-semibold tracking-tight hover:text-slate-900 hover:underline decoration-brand-400 decoration-2 underline-offset-4">(43) 99927-4561</a>
+          <p class="text-sm text-slate-600 leading-relaxed mt-4">Rua Espanha, 639, Centro<br>Cambé - PR, 86181-050</p><p class="flex items-start gap-2 text-sm text-slate-900 font-medium border-t [&>svg]:mt-0.5 border-slate-100 mt-5 pt-5"><span class="iconify w-4 h-4 text-brand-400" data-icon="solar:clock-circle-linear" aria-hidden="true"></span><span>Terça a sexta, 8h às 18h<br>Sábado, 8h às 12h</span></p></div>
       </div>
     </div>
-  </header>
-
-  <main>
-
-    <!-- HERO -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <span class="selo">📍 Podologia em Cambé - PR · 10 anos de experiência</span>
-          <h1>Cuidado profissional para a saúde dos seus pés</h1>
-          <p>
-            Atendimento acolhedor para prevenção, conforto e tratamento dos pés,
-            com orientação profissional, técnicas atualizadas e acompanhamento
-            individualizado.
-          </p>
-          <div class="acoes">
-            <a class="botao" href="https://wa.me/c/5543999274561" target="_blank" rel="noopener">📅 Agendar avaliação</a>
-            <a class="botao secundario" href="#servicos">Ver serviços</a>
-          </div>
-        </div>
-        <div class="card-destaque">
-          <h2>Clínica PodoSaúde</h2>
-          <p>Cuidados com unhas Encravadas ou Inflamadas, calos e calosidades, micose, órtese/fibra e bem-estar dos pés.</p>
-          <ul>
-            <li>✅ Atendimento com hora marcada</li>
-            <li>✅ Ambiente limpo e acolhedor</li>
-            <li>✅ Orientação para cuidados em casa</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- SELOS DE CONFIANÇA -->
-    <section class="confianca">
-      <div class="container confianca">
-        <div class="item"><span class="icone">🦶</span> 10 anos de experiência</div>
-        <div class="item"><span class="icone">📅</span> Atendimento com hora marcada</div>
-        <div class="item"><span class="icone">🧼</span> Ambiente higienizado</div>
-        <div class="item"><span class="icone">🩺</span> Atenção ao pé diabético</div>
-      </div>
-    </section>
-
-    <!-- SERVIÇOS -->
-    <section id="servicos" class="secao">
-      <div class="container">
-        <div class="cabecalho-secao">
-          <h2>Serviços</h2>
-          <p class="subtitulo">Tratamentos especializados para cuidar da saúde e do bem-estar dos seus pés, com técnica e atenção individual.</p>
-        </div>
-        <div class="cards">
-          <article>
-            <div class="icone">🦶</div>
-            <h3>Unha encravada</h3>
-            <p>Avaliação e cuidado técnico para reduzir desconforto e orientar a prevenção de novas crises.</p>
-          </article>
-          <article>
-            <div class="icone">🧫</div>
-            <h3>Micose de unha</h3>
-            <p>Acompanhamento podológico e orientação para cuidados durante todo o tratamento.</p>
-          </article>
-          <article>
-            <div class="icone">🪶</div>
-            <h3>Calosidades</h3>
-            <p>Cuidados para aliviar incômodos causados por calos, rachaduras e ressecamento.</p>
-          </article>
-          <article>
-            <div class="icone">🛠️</div>
-            <h3>Órtese / Fibra</h3>
-            <p>Auxílio na correção do crescimento da unha com acompanhamento periódico e personalizado.</p>
-          </article>
-          <article>
-            <div class="icone">✂️</div>
-            <h3>Corte e limpeza</h3>
-            <p>Atendimento preventivo para manter os pés saudáveis, confortáveis e bem cuidados.</p>
-          </article>
-          <article>
-            <div class="icone">🩺</div>
-            <h3>Pé diabético</h3>
-            <p>Atenção especial, prevenção de lesões e orientação contínua para pacientes que exigem mais cuidado.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- SOBRE -->
-    <section id="sobre" class="secao clara">
-      <div class="container sobre-grid">
-        <div class="foto-sobre">
-          <img src="logo-podosaude.png" alt="Logo Clínica PodoSaúde" />
-        </div>
-        <div>
-          <h2>Sobre a Clínica PodoSaúde</h2>
-          <p>
-            Há 10 anos cuidando da saúde dos pés em Cambé e região, a Clínica
-            PodoSaúde oferece atendimento podológico completo, combinando técnica,
-            higiene e acolhimento em cada consulta, com total segurança e conforto.
-          </p>
-          <p>
-            Nosso objetivo é prevenir, tratar e orientar — para que você tenha
-            mais qualidade de vida a cada passo.
-          </p>
-          <div class="numeros">
-            <div class="numero">
-              <strong>10</strong>
-              <span>anos de experiência</span>
-            </div>
-            <div class="numero">
-              <strong>6</strong>
-              <span>especialidades atendidas</span>
-            </div>
-            <div class="numero">
-              <strong>100%</strong>
-              <span>atendimento personalizado</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- COMO FUNCIONA -->
-    <section id="como-funciona" class="secao">
-      <div class="container">
-        <div class="cabecalho-secao">
-          <h2>Como funciona o atendimento</h2>
-          <p class="subtitulo">Simples, rápido e sem complicação — do agendamento ao cuidado final.</p>
-        </div>
-        <div class="passos">
-          <div class="passo">
-            <div class="num">1</div>
-            <h3>Agende pelo WhatsApp</h3>
-            <p>Escolha o melhor dia e horário para sua avaliação na clínica.</p>
-          </div>
-          <div class="passo">
-            <div class="num">2</div>
-            <h3>Avaliação completa</h3>
-            <p>Avaliamos o seu caso com calma e explicamos o que será feito em cada etapa.</p>
-          </div>
-          <div class="passo">
-            <div class="num">3</div>
-            <h3>Cuidado e orientação</h3>
-            <p>Você recebe o tratamento e orientações práticas para manter os resultados em casa.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- DEPOIMENTOS -->
-    <section id="depoimentos" class="secao clara">
-      <div class="container">
-        <div class="cabecalho-secao">
-          <h2>O que dizem nossos pacientes</h2>
-          <p class="subtitulo">A confiança de quem já cuidou da saúde dos pés com a gente.</p>
-        </div>
-        <div class="depoimentos">
-          <div class="depoimento">
-            <div class="estrelas">★★★★★</div>
-            <p>"Atendimento super atencioso, me senti muito bem cuidada. Recomendo demais!"</p>
-            <div class="autor">
-              <div class="avatar">M</div>
-              <div><strong>Maria S.</strong><span>Paciente</span></div>
-            </div>
-          </div>
-          <div class="depoimento">
-            <div class="estrelas">★★★★★</div>
-            <p>"Profissional muito cuidadosa e ambiente bem limpinho. Resolveu meu problema de unha encravada."</p>
-            <div class="autor">
-              <div class="avatar">J</div>
-              <div><strong>João P.</strong><span>Paciente</span></div>
-            </div>
-          </div>
-          <div class="depoimento">
-            <div class="estrelas">★★★★★</div>
-            <p>"Ambiente limpinho, organizado e atendimento muito atencioso do início ao fim."</p>
-            <div class="autor">
-              <div class="avatar">A</div>
-              <div><strong>Ana L.</strong><span>Paciente</span></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- LOCALIZAÇÃO / MAPA -->
-    <section id="localizacao" class="secao">
-      <div class="container">
-        <div class="cabecalho-secao">
-          <h2>Onde estamos</h2>
-          <p class="subtitulo">Atendimento em clínica em Cambé - PR.</p>
-        </div>
-        <div class="localizacao-grid">
-          <div class="info-local">
-            <div class="info-item">
-              <div class="icone">📍</div>
-              <div>
-                <h3>Endereço</h3>
-                <p>Rua Espanha, 639 – Centro<br>Cambé - PR, 86181-050</p>
-              </div>
-            </div>
-            <div class="info-item">
-              <div class="icone">🕒</div>
-              <div>
-                <h3>Horário de atendimento</h3>
-                <p>Atendimento com hora marcada, de terça a sábado.</p>
-              </div>
-            </div>
-            <div class="info-item">
-              <div class="icone">🦶</div>
-              <div>
-                <h3>Especialidades</h3>
-                <p>Unha encravada e inflamadas, micose, calos e calosidades, órtese/fibra, pé diabético e mais.</p>
-              </div>
-            </div>
-            <div class="info-item">
-              <div class="icone">💬</div>
-              <div>
-                <h3>Contato</h3>
-                <p>Fale com a gente pelo WhatsApp para tirar dúvidas ou agendar sua avaliação.</p>
-              </div>
-            </div>
-            <a class="botao grande" href="https://wa.me/c/554399274561" target="_blank" rel="noopener">Chamar no WhatsApp</a>
-          </div>
-          <div class="mapa-wrap">
-            <iframe
-              src="https://www.google.com/maps?q=Rua+Espanha+639+Centro+Camb%C3%A9+PR+86181-050&output=embed"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              title="Mapa - Localização da Clínica PodoSaúde em Cambé, PR">
-            </iframe>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section id="faq" class="secao clara">
-      <div class="container">
-        <div class="cabecalho-secao">
-          <h2>Perguntas frequentes</h2>
-          <p class="subtitulo">Tire suas dúvidas antes de agendar sua avaliação.</p>
-        </div>
-        <div class="faq">
-          <details>
-            <summary>Preciso agendar com antecedência?</summary>
-            <p>Sim. O atendimento é feito com hora marcada para garantir mais atenção e qualidade durante a sua consulta. Agende pelo WhatsApp e combinamos o melhor horário para você.</p>
-          </details>
-          <details>
-            <summary>Onde fica a clínica?</summary>
-            <p>A Clínica PodoSaúde está localizada na Rua Espanha, 639 - Centro, Cambé - PR, 86181-050.</p>
-          </details>
-          <details>
-            <summary>Atendem pacientes com pé diabético?</summary>
-            <p>Sim, temos atenção especial para o cuidado do pé diabético, com orientação preventiva e cuidados adequados para reduzir riscos.</p>
-          </details>
-          <details>
-            <summary>Quais formas de pagamento são aceitas?</summary>
-            <p>As formas de pagamento são cartão de crédito/débito, dinheiro e PIX.</p>
-          </details>
-          <details>
-            <summary>Quanto tempo dura uma consulta?</summary>
-            <p>O tempo varia de acordo com o tipo de atendimento, mas em geral cada consulta dura entre 40 e 60 minutos.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA FINAL -->
-    <section class="secao">
-      <div class="container contato">
-        <div>
-          <h2>Agende sua avaliação</h2>
-          <p>Entre em contato pelo WhatsApp para verificar horários disponíveis.</p>
-          <p><strong>Localização:</strong> Rua Espanha 639 - Centro - Cambé - PR</p>
-          <p><strong>Atendimento:</strong> com horário marcado</p>
-        </div>
-        <a class="botao grande" href="https://wa.me/c/5543999274561" target="_blank" rel="noopener">Chamar no WhatsApp</a>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- RODAPÉ -->
-  <footer>
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <img src="logo-podosaude.png" alt="Logo Clínica PodoSaúde" class="footer-logo" />
-          <p>Cuidado profissional para a saúde dos seus pés, em Cambé - PR, com 10 anos de experiência.</p>
-        </div>
-        <div>
-          <h3>Navegação</h3>
-          <p><a href="#servicos">Serviços</a></p>
-          <p><a href="#sobre">Sobre</a></p>
-          <p><a href="#depoimentos">Depoimentos</a></p>
-          <p><a href="#localizacao">Localização</a></p>
-          <p><a href="#faq">Dúvidas frequentes</a></p>
-        </div>
-        <div>
-          <h3>Contato</h3>
-          <p>   (43) 99927-4561</p>
-          <p>💬 <a href="https://wa.me/c/5543999274561" target="_blank" rel="noopener">Agendar pelo WhatsApp</a></p>
-          <p>🕒 Atendimento com hora marcada</p>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>© <span id="ano"></span> Clínica PodoSaúde. Todos os direitos reservados.</p>
-      </div>
+    <div class="bg-brand-400 rounded-sm p-8 lg:px-12 lg:py-12 flex flex-col md:flex-row items-center justify-between gap-8 relative overflow-hidden">
+      
+      <div class="relative text-center md:text-left"><h3 class="text-3xl font-medium text-slate-900 tracking-tight mb-2">Vamos cuidar dos seus pés?</h3><p class="text-slate-900">Chame no WhatsApp e combine o melhor horário.</p></div>
+      <a href="https://wa.me/5543999274561?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Cl%C3%ADnica%20PodoSa%C3%BAde." target="_blank" rel="noopener" class="relative bg-white text-slate-900 pl-8 pr-5 py-4 rounded font-semibold text-sm hover:bg-brand-50 transition-all flex items-center gap-4 group shadow-lg whitespace-nowrap">Agendar consulta<span class="w-7 h-7 bg-brand-400 text-slate-900 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform"><span class="iconify w-3.5 h-3.5" data-icon="solar:arrow-right-linear" aria-hidden="true"></span></span></a>
     </div>
-  </footer>
+  </div>
+</section>
 
-  <!-- BOTÃO WHATSAPP FLUTUANTE -->
-  <a class="whatsapp-flutuante" href="https://wa.me/c/5543999274561" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
-    💬
-  </a>
+<!-- Dúvidas -->
+<section id="duvidas" class="z-10 w-full border-t border-slate-100 relative bg-white">
+  <div class="px-6 lg:px-[6%] max-w-[1600px] mx-auto py-24 grid lg:grid-cols-12 gap-8"><h2 class="lg:col-span-4 text-4xl font-semibold tracking-tight">Dúvidas comuns</h2><div class="lg:col-span-8"><details class="group border-b border-slate-100"><summary class="py-6 flex items-center justify-between gap-6 cursor-pointer list-none"><span class="font-display text-lg font-medium text-slate-900 group-hover:underline decoration-brand-400 decoration-2 underline-offset-4">Preciso agendar com antecedência?</span><span class="text-slate-400 group-hover:text-brand-400 group-open:rotate-45 transition-transform shrink-0"><span class="iconify w-5 h-5" data-icon="solar:add-circle-linear" aria-hidden="true"></span></span></summary><p class="pb-8 text-slate-600 leading-relaxed max-w-prose">Sim. O atendimento é feito com hora marcada para garantir mais atenção e qualidade durante a sua consulta. Agende pelo WhatsApp e combinamos o melhor horário para você.</p></details><details class="group border-b border-slate-100"><summary class="py-6 flex items-center justify-between gap-6 cursor-pointer list-none"><span class="font-display text-lg font-medium text-slate-900 group-hover:underline decoration-brand-400 decoration-2 underline-offset-4">Qual é o horário de atendimento?</span><span class="text-slate-400 group-hover:text-brand-400 group-open:rotate-45 transition-transform shrink-0"><span class="iconify w-5 h-5" data-icon="solar:add-circle-linear" aria-hidden="true"></span></span></summary><p class="pb-8 text-slate-600 leading-relaxed max-w-prose">De terça a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. O atendimento é sempre com hora marcada.</p></details><details class="group border-b border-slate-100"><summary class="py-6 flex items-center justify-between gap-6 cursor-pointer list-none"><span class="font-display text-lg font-medium text-slate-900 group-hover:underline decoration-brand-400 decoration-2 underline-offset-4">Atendem pacientes com pé diabético?</span><span class="text-slate-400 group-hover:text-brand-400 group-open:rotate-45 transition-transform shrink-0"><span class="iconify w-5 h-5" data-icon="solar:add-circle-linear" aria-hidden="true"></span></span></summary><p class="pb-8 text-slate-600 leading-relaxed max-w-prose">Sim, temos atenção especial para o cuidado do pé diabético, com orientação preventiva e cuidados adequados para reduzir riscos.</p></details><details class="group border-b border-slate-100"><summary class="py-6 flex items-center justify-between gap-6 cursor-pointer list-none"><span class="font-display text-lg font-medium text-slate-900 group-hover:underline decoration-brand-400 decoration-2 underline-offset-4">Quais formas de pagamento são aceitas?</span><span class="text-slate-400 group-hover:text-brand-400 group-open:rotate-45 transition-transform shrink-0"><span class="iconify w-5 h-5" data-icon="solar:add-circle-linear" aria-hidden="true"></span></span></summary><p class="pb-8 text-slate-600 leading-relaxed max-w-prose">As formas de pagamento são cartão de crédito/débito, dinheiro e PIX.</p></details><details class="group border-b border-slate-100"><summary class="py-6 flex items-center justify-between gap-6 cursor-pointer list-none"><span class="font-display text-lg font-medium text-slate-900 group-hover:underline decoration-brand-400 decoration-2 underline-offset-4">Quanto tempo dura uma consulta?</span><span class="text-slate-400 group-hover:text-brand-400 group-open:rotate-45 transition-transform shrink-0"><span class="iconify w-5 h-5" data-icon="solar:add-circle-linear" aria-hidden="true"></span></span></summary><p class="pb-8 text-slate-600 leading-relaxed max-w-prose">O tempo varia de acordo com o tipo de atendimento, mas em geral cada consulta dura entre 40 e 60 minutos.</p></details></div></div>
+</section>
+</main>
 
-  <script>
-    // Ano dinâmico no rodapé
-    document.getElementById('ano').textContent = new Date().getFullYear();
+<footer class="relative w-full border-t border-slate-100 bg-slate-50 z-10 pt-20 pb-28 md:pb-12">
+  <div class="max-w-[1600px] mx-auto px-6 lg:px-[6%]">
+    <div class="grid md:grid-cols-12 gap-12 mb-16 items-start">
+      <div class="md:col-span-5"><img src="assets/logo.png" alt="Clínica PodoSaúde" width="305" height="293" class="w-40 h-auto" loading="lazy"></div>
+      <nav class="md:col-span-3 flex flex-col gap-4 text-sm text-slate-600" aria-label="Rodapé"><a href="#servicos" class="hover:text-slate-900 hover:underline decoration-brand-400 decoration-2 underline-offset-4">Serviços</a><a href="#sinais" class="hover:text-slate-900 hover:underline decoration-brand-400 decoration-2 underline-offset-4">Quando procurar</a><a href="#depoimentos" class="hover:text-slate-900 hover:underline decoration-brand-400 decoration-2 underline-offset-4">Depoimentos</a><a href="#local" class="hover:text-slate-900 hover:underline decoration-brand-400 decoration-2 underline-offset-4">Localização</a><a href="#duvidas" class="hover:text-slate-900 hover:underline decoration-brand-400 decoration-2 underline-offset-4">Dúvidas</a></nav>
+      <div class="md:col-span-4 bg-white border border-slate-200 p-6 rounded-sm"><span class="block text-sm text-slate-600 mb-2">Agendamentos</span><a href="tel:+5543999274561" class="block text-2xl font-semibold hover:text-slate-900 hover:underline decoration-brand-400 decoration-2 underline-offset-4 mb-2">(43) 99927-4561</a><address class="not-italic text-sm text-slate-600 leading-relaxed">Rua Espanha, 639, Centro<br>Cambé - PR, 86181-050</address><p class="text-sm text-slate-600 mt-2"><span>Terça a sexta, 8h às 18h<br>Sábado, 8h às 12h</span></p></div>
+    </div>
+    <p class="pt-8 border-t border-slate-200 text-xs text-slate-500">© 2026 Clínica PodoSaúde. Todos os direitos reservados.</p>
+  </div>
+</footer>
+<a href="https://wa.me/5543999274561?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Cl%C3%ADnica%20PodoSa%C3%BAde." target="_blank" rel="noopener" class="lg:hidden fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-brand-400 text-slate-900 flex items-center justify-center shadow-lg shadow-slate-900/20" aria-label="Agendar pelo WhatsApp"><span class="iconify w-7 h-7" data-icon="ri:whatsapp-line" aria-hidden="true"></span></a>
 
-    // Menu mobile
-    const menuToggle = document.getElementById('menuToggle');
-    const menuNav = document.getElementById('menuNav');
-    menuToggle.addEventListener('click', () => {
-      menuNav.classList.toggle('aberto');
-    });
-    // Fecha o menu ao clicar em um link
-    menuNav.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => menuNav.classList.remove('aberto'));
-    });
-  </script>
-
+<script src="assets/script.js"></script>
 </body>
 </html>
